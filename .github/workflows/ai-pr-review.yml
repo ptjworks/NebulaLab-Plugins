@@ -172,13 +172,13 @@ jobs:
         )
       )
     # Keep this uses pin and central_workflow_sha identical; caller review enforces this trust boundary.
-    uses: ptjworks/ci-central/.github/workflows/pr-review.yml@7d04495e9214c814a3b3b17ec85d38cdb25e3e89
+    uses: ptjworks/ci-central/.github/workflows/pr-review.yml@d3250211361dc8b11b2261dbfaee32ff6b5222da
     permissions:
       contents: read
       issues: write
       pull-requests: write
     with:
-      central_workflow_sha: 7d04495e9214c814a3b3b17ec85d38cdb25e3e89
+      central_workflow_sha: d3250211361dc8b11b2261dbfaee32ff6b5222da
     secrets:
       PR_AGENT_LANE_A_KEY: ${{ secrets.PR_AGENT_LANE_A_KEY }}
       PR_AGENT_LANE_A_API_BASE: ${{ secrets.PR_AGENT_LANE_A_API_BASE }}
